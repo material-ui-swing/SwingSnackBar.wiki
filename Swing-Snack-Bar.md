@@ -1,6 +1,0 @@
-- [Introduction]()
-- [How use the component]()
-- [How create custom style for component]()
-- [How contribute]()
-- [Author]()
-- [License]()
